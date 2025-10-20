@@ -1,0 +1,78 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    background: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    margin-bottom: 40px;
+}
+
+.navbar img {
+    height: 35px;
+    width: auto;
+}
+
+.nav-profile {
+    height: 30px !important;
+    width: 30px !important;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.nav-profile:hover {
+    transform: scale(1.05);
+}
+
+/* Make navbar responsive */
+@media screen and (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar img {
+        height: 30px;
+    }
+
+    .nav-profile {
+        height: 25px !important;
+        width: 25px !important;
+    }
+}
+
+/* Add some subtle animations */
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.navbar {
+    animation: slideDown 0.3s ease-out;
+}
+
+/* Add hover effects */
+.navbar img:first-child:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+/* Add a subtle gradient border bottom */
+.navbar::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(to right, #e6e6e6, #ffffff, #e6e6e6);
+}

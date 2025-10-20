@@ -1,0 +1,85 @@
+.listProduct {
+  padding: 40px;
+  font-family: poppins;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.listProduct h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.productlist-format-main {
+  display: grid;
+  grid-template-columns: 1.5fr 2fr 1fr 1fr 1.5fr 0.5fr;
+  align-items: center;
+  background-color: #eaeaea;
+  padding: 12px 20px;
+  font-weight: 600;
+  color: #555;
+  border-radius: 8px;
+}
+
+.listproduct-allproducts {
+  margin-top: 10px;
+}
+
+.listproduct-format {
+  display: grid;
+  grid-template-columns: 1.5fr 2fr 1fr 1fr 1.5fr 0.5fr;
+  align-items: center;
+  padding: 14px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  transition: background-color 0.2s ease;
+}
+
+.listproduct-format:hover {
+  background-color: #f1f1f1;
+}
+
+.listproduct-image {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.listproduct-removebtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  transition: transform 0.2s ease;
+}
+
+.listproduct-removebtn img {
+  width: 20px;
+  height: 20px;
+}
+
+.listproduct-removebtn:hover {
+  transform: scale(1.1);
+}
+
+@media screen and (max-width: 768px) {
+  .productlist-format-main,
+  .listproduct-format {
+    grid-template-columns: 1fr 2fr 1fr 1fr;
+    font-size: 14px;
+  }
+
+  .listproduct-image {
+    width: 50px;
+    height: 50px;
+  }
+
+  .listproduct-removebtn img {
+    width: 18px;
+    height: 18px;
+  }
+}
