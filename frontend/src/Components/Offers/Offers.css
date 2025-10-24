@@ -1,0 +1,154 @@
+.offers {
+    width: 85%;
+    height: 50vh;
+    margin: 100px auto;
+    padding: 50px 100px;
+    display: flex;
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+    align-items: center;
+    overflow: hidden;
+}
+
+.offers-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.offers-left h1 {
+    color: #171717;
+    font-size: 65px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.offers-left h1:nth-child(1) {
+    color: #ff4141;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.offers-left p {
+    color: #171717;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.offers-left button {
+    width: 250px;
+    height: 60px;
+    border-radius: 30px;
+    background: #ff4141;
+    border: none;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.offers-left button:hover {
+    background: #ff2d2d;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255, 65, 65, 0.2);
+}
+
+.offers-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.offers-right img {
+    width: 85%;
+    height: auto;
+    max-height: 45vh;
+    object-fit: contain;
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.offers-right img:hover {
+    transform: scale(1.08);
+}
+
+/* Responsive Design */
+@media (max-width: 1280px) {
+    .offers {
+        padding: 0 80px;
+        height: 50vh;
+    }
+
+    .offers-left h1 {
+        font-size: 65px;
+    }
+
+    .offers-left h1:nth-child(1) {
+        font-size: 24px;
+    }
+
+    .offers-left p {
+        font-size: 20px;
+    }
+
+    .offers-left button {
+        width: 220px;
+        height: 60px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .offers {
+        padding: 0 60px;
+        height: auto;
+        margin: 40px auto;
+    }
+
+    .offers-left h1 {
+        font-size: 50px;
+    }
+
+    .offers-left h1:nth-child(1) {
+        font-size: 22px;
+    }
+
+    .offers-right img {
+        width: 90%;
+    }
+}
+
+@media (max-width: 800px) {
+    .offers {
+        width: 90%;
+        padding: 0 40px;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .offers-left {
+        text-align: center;
+        align-items: center;
+    }
+
+    .offers-left h1 {
+        font-size: 40px;
+    }
+
+    .offers-left button {
+        width: 200px;
+        height: 50px;
+        font-size: 18px;
+    }
+
+    .offers-right {
+        justify-content: center;
+    }
+
+    .offers-right img {
+        width: 70%;
+    }
+}

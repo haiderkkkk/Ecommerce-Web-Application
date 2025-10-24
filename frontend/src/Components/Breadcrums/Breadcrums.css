@@ -1,0 +1,106 @@
+.breadcrum {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #5e5e5e;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 60px 170px;
+    text-transform: capitalize;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.breadcrum img {
+    width: 14px;
+    height: 14px;
+    opacity: 0.6;
+}
+
+/* Hover effects on text elements */
+.breadcrum span:hover {
+    color: #ff4141;
+    cursor: pointer;
+}
+
+/* Style for the last item (current page) */
+.breadcrum span:last-child {
+    color: #ff4141;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 1280px) {
+    .breadcrum {
+        margin: 40px 50px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .breadcrum {
+        margin: 30px 30px;
+        font-size: 14px;
+        gap: 6px;
+    }
+
+    .breadcrum img {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .breadcrum {
+        margin: 20px 20px;
+        font-size: 13px;
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    .breadcrum img {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .breadcrum {
+        margin: 15px 15px;
+        font-size: 12px;
+        gap: 4px;
+    }
+
+    .breadcrum img {
+        width: 8px;
+        height: 8px;
+    }
+
+    .breadcrum span {
+        max-width: 120px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .breadcrum span:last-child {
+        max-width: none;
+    }
+}
+
+/* Animation for page load */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.breadcrum {
+    animation: fadeIn 0.3s ease-out forwards;
+}
